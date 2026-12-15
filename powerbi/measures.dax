@@ -1,0 +1,17 @@
+-- New table
+DimDate = ADDCOLUMNS(CALENDAR(DATE(2025,1,1), DATE(2025,12,31)),
+    "Year", YEAR([Date]), "MonthNo", MONTH([Date]), "Month", FORMAT([Date], "MMM"))
+
+-- New table
+DimCategory = DISTINCT(budgets[category])
+
+-- Measures (add one at a time)
+Net Spend = SUM(clean_expenses[amount])
+Total Budget = SUM(budgets[budget_amount])
+Variance = [Total Budget] - [Net Spend]
+Budget Used % = DIVIDE([Net Spend], [Total Budget])
+Refunds = -CALCULATE([Net Spend], clean_expenses[txn_type] = "Refund")
+Uncategorised Spend = CALCULATE([Net Spend], KEEPFILTERS(DimCategory[category] = "Uncategorised"))
+Breach Count = COUNTROWS(FILTER(CROSSJOIN(VALUES(DimDate[MonthNo]), VALUES(DimCategory[category])), [Variance] < 0))
+Previous Month Spend = CALCULATE([Net Spend], DATEADD(DimDate[Date], -1, MONTH))
+MoM Change % = DIVIDE([Net Spend] - [Previous Month Spend], [Previous Month Spend])

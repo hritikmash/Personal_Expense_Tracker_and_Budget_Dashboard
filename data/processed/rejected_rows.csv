@@ -1,0 +1,12 @@
+txn_id,txn_date,description,category,amount,payment_mode,reason
+T00255,2025-08-02,BigBasket,,1246.00,UPI,duplicate row
+T00389,2025-11-22,Jio Recharge,,471.00,NetBanking,duplicate row
+T00288,2025-08-31,Zomato,,675.00,Card,duplicate row
+T00150,03/05/2025,Uber,,421.00,Card,duplicate row
+T00305,2025-09-11,Zomato,,626.00,UPI,duplicate row
+T00294,04-Sep-2025,Jio Recharge,,764.00,Cash,duplicate row
+T00071,2025-02-28,Netflix,,205.00,UPI,duplicate row
+T00279,2025-08-27,Amazon,,1802.00,UPI,duplicate row
+T90001,2025-02-30,Swiggy,,250.00,UPI,invalid date
+T90002,2025-03-10,DMart,,,Card,invalid amount
+T90003,2025-07-05,Zomato,,abc,UPI,invalid amount

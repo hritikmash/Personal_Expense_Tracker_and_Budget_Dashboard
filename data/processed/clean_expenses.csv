@@ -1,0 +1,433 @@
+txn_id,txn_date,description,category,amount,payment_mode,txn_type
+T00001,2025-01-01,Uber,Transport,120.0,UPI,Expense
+T00002,2025-01-02,Apollo Pharmacy,Health,925.0,UPI,Expense
+T00003,2025-01-02,Zomato,Food & Dining,293.0,Card,Expense
+T00004,2025-01-03,DMart,Groceries,1284.0,Card,Expense
+T00005,2025-01-03,Uber,Transport,442.0,UPI,Expense
+T00006,2025-01-05,UPI transfer to Ravi,Uncategorised,148.0,UPI,Expense
+T00007,2025-01-05,Zomato,Food & Dining,698.0,NetBanking,Expense
+T00008,2025-01-06,BigBasket,Groceries,513.0,Card,Expense
+T00009,2025-01-06,Swiggy,Food & Dining,510.0,NetBanking,Expense
+T00010,2025-01-06,Zomato,Food & Dining,423.0,UPI,Expense
+T00011,2025-01-07,Myntra,Shopping,1951.0,Card,Expense
+T00012,2025-01-07,Uber,Transport,435.0,UPI,Expense
+T00013,2025-01-08,Delhi Metro Recharge,Transport,415.0,Card,Expense
+T00014,2025-01-09,Amazon refund,Shopping,-634.0,UPI,Refund
+T00015,2025-01-09,BigBasket,Groceries,783.0,NetBanking,Expense
+T00016,2025-01-11,Amazon,Shopping,476.0,Card,Expense
+T00017,2025-01-11,BigBasket,Groceries,1529.0,UPI,Expense
+T00018,2025-01-13,Amazon,Shopping,1451.0,UPI,Expense
+T00019,2025-01-13,Uber,Transport,142.0,UPI,Expense
+T00020,2025-01-14,Zomato,Food & Dining,340.0,Cash,Expense
+T00021,2025-01-15,BigBasket,Groceries,1738.0,NetBanking,Expense
+T00022,2025-01-15,House Rent,Rent,12000.0,UPI,Expense
+T00023,2025-01-18,DMart,Groceries,1862.0,Cash,Expense
+T00024,2025-01-23,Swiggy,Food & Dining,170.0,UPI,Expense
+T00025,2025-01-24,Swiggy,Food & Dining,344.0,NetBanking,Expense
+T00026,2025-01-25,Electricity Bill,Utilities,1446.0,UPI,Expense
+T00027,2025-01-28,Uber,Transport,392.0,Cash,Expense
+T00028,2025-01-28,Udemy Course,Education,1406.0,UPI,Expense
+T00029,2025-01-29,BookMyShow,Entertainment,255.0,NetBanking,Expense
+T00030,2025-01-29,Delhi Metro Recharge,Transport,244.0,Card,Expense
+T00031,2025-01-29,Netflix,Entertainment,409.0,UPI,Expense
+T00032,2025-01-30,Jio Recharge,Utilities,406.0,Card,Expense
+T00033,2025-01-30,Uber,Transport,239.0,NetBanking,Expense
+T00034,2025-01-31,Swiggy,Food & Dining,340.0,Cash,Expense
+T00035,2025-01-31,Swiggy,Food & Dining,381.0,Cash,Expense
+T00036,2025-01-31,Swiggy,Food & Dining,521.0,Cash,Expense
+T00037,2025-02-01,House Rent,Rent,12000.0,NetBanking,Expense
+T00038,2025-02-01,Swiggy,Food & Dining,644.0,Cash,Expense
+T00039,2025-02-01,Uber,Transport,120.0,UPI,Expense
+T00040,2025-02-02,DMart,Groceries,724.0,NetBanking,Expense
+T00041,2025-02-02,Jio Recharge,Utilities,440.0,UPI,Expense
+T00042,2025-02-03,Uber,Transport,305.0,Cash,Expense
+T00043,2025-02-04,BigBasket,Groceries,1742.0,Card,Expense
+T00044,2025-02-05,BigBasket,Groceries,524.0,UPI,Expense
+T00045,2025-02-05,Zomato,Food & Dining,268.0,NetBanking,Expense
+T00046,2025-02-06,Amazon,Shopping,2879.0,NetBanking,Expense
+T00047,2025-02-06,BookMyShow,Entertainment,477.0,UPI,Expense
+T00048,2025-02-07,Apollo Pharmacy,Health,510.0,UPI,Expense
+T00049,2025-02-09,BigBasket,Groceries,836.0,NetBanking,Expense
+T00050,2025-02-10,Swiggy,Food & Dining,222.0,NetBanking,Expense
+T00051,2025-02-10,Swiggy,Food & Dining,463.0,UPI,Expense
+T00052,2025-02-12,Electricity Bill,Utilities,1103.0,UPI,Expense
+T00053,2025-02-15,DMart,Groceries,1027.0,NetBanking,Expense
+T00054,2025-02-15,Uber,Transport,162.0,UPI,Expense
+T00055,2025-02-16,Udemy Course,Education,1334.0,UPI,Expense
+T00056,2025-02-16,Zomato,Food & Dining,464.0,Card,Expense
+T00057,2025-02-17,Amazon,Shopping,825.0,UPI,Expense
+T00058,2025-02-19,Amazon refund,Shopping,-597.0,NetBanking,Refund
+T00059,2025-02-19,UPI transfer to Ravi,Uncategorised,1245.0,NetBanking,Expense
+T00060,2025-02-19,Uber,Transport,176.0,UPI,Expense
+T00061,2025-02-22,Delhi Metro Recharge,Transport,340.0,Cash,Expense
+T00062,2025-02-23,Uber,Transport,377.0,NetBanking,Expense
+T00063,2025-02-23,Zomato,Food & Dining,300.0,NetBanking,Expense
+T00064,2025-02-24,Zomato,Food & Dining,483.0,Card,Expense
+T00065,2025-02-25,Delhi Metro Recharge,Transport,453.0,Cash,Expense
+T00066,2025-02-25,Uber,Transport,286.0,NetBanking,Expense
+T00067,2025-02-26,BigBasket,Groceries,853.0,Card,Expense
+T00068,2025-02-26,Swiggy,Food & Dining,331.0,UPI,Expense
+T00069,2025-02-26,Swiggy,Food & Dining,349.0,UPI,Expense
+T00070,2025-02-27,Myntra,Shopping,672.0,UPI,Expense
+T00071,2025-02-28,Netflix,Entertainment,205.0,UPI,Expense
+T00072,2025-02-28,Swiggy,Food & Dining,340.0,Card,Expense
+T00073,2025-03-01,BigBasket,Groceries,1399.0,Card,Expense
+T00074,2025-03-01,DMart,Groceries,811.0,UPI,Expense
+T00075,2025-03-01,Delhi Metro Recharge,Transport,362.0,Cash,Expense
+T00076,2025-03-01,Uber,Transport,120.0,Card,Expense
+T00077,2025-03-02,Uber,Transport,185.0,UPI,Expense
+T00078,2025-03-03,BookMyShow,Entertainment,533.0,NetBanking,Expense
+T00079,2025-03-05,Zomato,Food & Dining,487.0,NetBanking,Expense
+T00080,2025-03-06,UPI transfer to Ravi,Uncategorised,774.0,Cash,Expense
+T00081,2025-03-08,BigBasket,Groceries,511.0,NetBanking,Expense
+T00082,2025-03-09,BigBasket,Groceries,1560.0,Cash,Expense
+T00083,2025-03-09,DMart,Groceries,1850.0,UPI,Expense
+T00084,2025-03-10,Netflix,Entertainment,435.0,UPI,Expense
+T00085,2025-03-11,Jio Recharge,Utilities,550.0,Card,Expense
+T00086,2025-03-11,Swiggy,Food & Dining,459.0,UPI,Expense
+T00087,2025-03-12,House Rent,Rent,12000.0,Cash,Expense
+T00088,2025-03-12,Uber,Transport,296.0,Card,Expense
+T00089,2025-03-14,Amazon refund,Shopping,-260.0,UPI,Refund
+T00090,2025-03-14,Electricity Bill,Utilities,2137.0,NetBanking,Expense
+T00091,2025-03-14,Myntra,Shopping,927.0,NetBanking,Expense
+T00092,2025-03-14,Swiggy,Food & Dining,179.0,Card,Expense
+T00093,2025-03-15,Apollo Pharmacy,Health,1083.0,Cash,Expense
+T00094,2025-03-15,Delhi Metro Recharge,Transport,326.0,Cash,Expense
+T00095,2025-03-15,Udemy Course,Education,1187.0,NetBanking,Expense
+T00096,2025-03-16,Swiggy,Food & Dining,586.0,Card,Expense
+T00097,2025-03-17,Swiggy,Food & Dining,559.0,UPI,Expense
+T00098,2025-03-19,Amazon,Shopping,1721.0,UPI,Expense
+T00099,2025-03-21,Zomato,Food & Dining,240.0,NetBanking,Expense
+T00100,2025-03-22,BigBasket,Groceries,904.0,UPI,Expense
+T00101,2025-03-22,Zomato,Food & Dining,461.0,Card,Expense
+T00102,2025-03-28,Zomato,Food & Dining,405.0,NetBanking,Expense
+T00103,2025-03-29,Amazon,Shopping,1934.0,Card,Expense
+T00104,2025-03-29,Swiggy,Food & Dining,278.0,Card,Expense
+T00105,2025-03-29,Uber,Transport,244.0,Cash,Expense
+T00106,2025-03-30,Uber,Transport,93.0,UPI,Expense
+T00107,2025-03-31,Swiggy,Food & Dining,340.0,Cash,Expense
+T00108,2025-03-31,Uber,Transport,138.0,Card,Expense
+T00109,2025-04-01,Jio Recharge,Utilities,776.0,UPI,Expense
+T00110,2025-04-01,Uber,Transport,120.0,Card,Expense
+T00111,2025-04-02,Netflix,Entertainment,565.0,UPI,Expense
+T00112,2025-04-02,Swiggy,Food & Dining,629.0,Card,Expense
+T00113,2025-04-05,BigBasket,Groceries,1365.0,Card,Expense
+T00114,2025-04-06,BookMyShow,Entertainment,278.0,NetBanking,Expense
+T00115,2025-04-07,DMart,Groceries,1655.0,Card,Expense
+T00116,2025-04-07,DMart,Groceries,1764.0,UPI,Expense
+T00117,2025-04-08,Myntra,Shopping,2496.0,NetBanking,Expense
+T00118,2025-04-09,Uber,Transport,216.0,NetBanking,Expense
+T00119,2025-04-10,UPI transfer to Ravi,Uncategorised,365.0,Card,Expense
+T00120,2025-04-11,Amazon,Shopping,3045.0,UPI,Expense
+T00121,2025-04-11,BigBasket,Groceries,931.0,NetBanking,Expense
+T00122,2025-04-12,Amazon refund,Shopping,-504.0,Cash,Refund
+T00123,2025-04-12,Swiggy,Food & Dining,404.0,Cash,Expense
+T00124,2025-04-12,Zomato,Food & Dining,242.0,Card,Expense
+T00125,2025-04-12,Zomato,Food & Dining,588.0,NetBanking,Expense
+T00126,2025-04-14,Swiggy,Food & Dining,155.0,UPI,Expense
+T00127,2025-04-14,Zomato,Food & Dining,375.0,UPI,Expense
+T00128,2025-04-15,BigBasket,Groceries,775.0,UPI,Expense
+T00129,2025-04-17,Delhi Metro Recharge,Transport,295.0,Cash,Expense
+T00130,2025-04-18,House Rent,Rent,12000.0,Card,Expense
+T00131,2025-04-18,Uber,Transport,140.0,NetBanking,Expense
+T00132,2025-04-19,Uber,Transport,133.0,Cash,Expense
+T00133,2025-04-22,Amazon,Shopping,2511.0,Cash,Expense
+T00134,2025-04-22,Udemy Course,Education,1092.0,Card,Expense
+T00135,2025-04-24,BigBasket,Groceries,1612.0,UPI,Expense
+T00136,2025-04-25,Delhi Metro Recharge,Transport,440.0,Card,Expense
+T00137,2025-04-25,Electricity Bill,Utilities,1987.0,Card,Expense
+T00138,2025-04-25,Swiggy,Food & Dining,516.0,NetBanking,Expense
+T00139,2025-04-28,Apollo Pharmacy,Health,560.0,UPI,Expense
+T00140,2025-04-28,Swiggy,Food & Dining,434.0,NetBanking,Expense
+T00141,2025-04-29,Uber,Transport,271.0,Card,Expense
+T00142,2025-04-29,Zomato,Food & Dining,654.0,Card,Expense
+T00143,2025-04-30,Swiggy,Food & Dining,340.0,NetBanking,Expense
+T00144,2025-04-30,Uber,Transport,175.0,Card,Expense
+T00145,2025-05-01,Apollo Pharmacy,Health,393.0,Cash,Expense
+T00146,2025-05-01,BookMyShow,Entertainment,497.0,Card,Expense
+T00147,2025-05-01,Uber,Transport,120.0,UPI,Expense
+T00148,2025-05-02,BigBasket,Groceries,830.0,Cash,Expense
+T00149,2025-05-03,Electricity Bill,Utilities,1698.0,NetBanking,Expense
+T00150,2025-05-03,Uber,Transport,421.0,Card,Expense
+T00151,2025-05-04,Swiggy,Food & Dining,179.0,Cash,Expense
+T00152,2025-05-04,Uber,Transport,419.0,NetBanking,Expense
+T00153,2025-05-06,Myntra,Shopping,1745.0,Cash,Expense
+T00154,2025-05-07,Amazon,Shopping,2694.0,NetBanking,Expense
+T00155,2025-05-07,UPI transfer to Ravi,Uncategorised,1002.0,NetBanking,Expense
+T00156,2025-05-09,DMart,Groceries,1536.0,UPI,Expense
+T00157,2025-05-09,Jio Recharge,Utilities,782.0,Cash,Expense
+T00158,2025-05-10,DMart,Groceries,1189.0,NetBanking,Expense
+T00159,2025-05-10,Delhi Metro Recharge,Transport,422.0,Card,Expense
+T00160,2025-05-10,Netflix,Entertainment,562.0,NetBanking,Expense
+T00161,2025-05-11,Uber,Transport,306.0,NetBanking,Expense
+T00162,2025-05-12,Zomato,Food & Dining,246.0,UPI,Expense
+T00163,2025-05-12,Zomato,Food & Dining,642.0,NetBanking,Expense
+T00164,2025-05-14,Swiggy,Food & Dining,558.0,UPI,Expense
+T00165,2025-05-14,Zomato,Food & Dining,445.0,Cash,Expense
+T00166,2025-05-16,Delhi Metro Recharge,Transport,209.0,Card,Expense
+T00167,2025-05-17,BigBasket,Groceries,1337.0,Cash,Expense
+T00168,2025-05-17,Uber,Transport,183.0,NetBanking,Expense
+T00169,2025-05-18,BigBasket,Groceries,1141.0,Cash,Expense
+T00170,2025-05-18,Swiggy,Food & Dining,366.0,Card,Expense
+T00171,2025-05-19,Udemy Course,Education,410.0,Cash,Expense
+T00172,2025-05-21,Amazon refund,Shopping,-304.0,Cash,Refund
+T00173,2025-05-24,BigBasket,Groceries,1555.0,UPI,Expense
+T00174,2025-05-24,Swiggy,Food & Dining,539.0,Cash,Expense
+T00175,2025-05-27,Zomato,Food & Dining,408.0,Cash,Expense
+T00176,2025-05-29,House Rent,Rent,12000.0,Cash,Expense
+T00177,2025-05-29,Swiggy,Food & Dining,333.0,UPI,Expense
+T00178,2025-05-31,Amazon,Shopping,2229.0,NetBanking,Expense
+T00179,2025-05-31,Swiggy,Food & Dining,340.0,NetBanking,Expense
+T00180,2025-05-31,Uber,Transport,298.0,Cash,Expense
+T00181,2025-06-01,Uber,Transport,120.0,NetBanking,Expense
+T00182,2025-06-02,BigBasket,Groceries,928.0,Cash,Expense
+T00183,2025-06-02,Swiggy,Food & Dining,378.0,Cash,Expense
+T00184,2025-06-03,DMart,Groceries,791.0,Card,Expense
+T00185,2025-06-03,Myntra,Shopping,1022.0,UPI,Expense
+T00186,2025-06-04,Zomato,Food & Dining,342.0,UPI,Expense
+T00187,2025-06-05,UPI transfer to Ravi,Uncategorised,1032.0,NetBanking,Expense
+T00188,2025-06-06,Apollo Pharmacy,Health,193.0,Card,Expense
+T00189,2025-06-06,BigBasket,Groceries,743.0,UPI,Expense
+T00190,2025-06-06,Zomato,Food & Dining,269.0,Cash,Expense
+T00191,2025-06-08,Uber,Transport,192.0,Cash,Expense
+T00192,2025-06-09,BookMyShow,Entertainment,405.0,UPI,Expense
+T00193,2025-06-09,Uber,Transport,412.0,Card,Expense
+T00194,2025-06-09,Zomato,Food & Dining,278.0,Card,Expense
+T00195,2025-06-10,Swiggy,Food & Dining,154.0,UPI,Expense
+T00196,2025-06-10,Swiggy,Food & Dining,548.0,Card,Expense
+T00197,2025-06-12,Uber,Transport,223.0,UPI,Expense
+T00198,2025-06-13,Amazon,Shopping,3152.0,Card,Expense
+T00199,2025-06-14,Electricity Bill,Utilities,2363.0,NetBanking,Expense
+T00200,2025-06-15,Amazon,Shopping,1305.0,Cash,Expense
+T00201,2025-06-15,BigBasket,Groceries,1545.0,NetBanking,Expense
+T00202,2025-06-16,Delhi Metro Recharge,Transport,488.0,Card,Expense
+T00203,2025-06-16,Swiggy,Food & Dining,605.0,Card,Expense
+T00204,2025-06-17,Amazon refund,Shopping,-325.0,Cash,Refund
+T00205,2025-06-18,Delhi Metro Recharge,Transport,299.0,UPI,Expense
+T00206,2025-06-19,BigBasket,Groceries,641.0,Cash,Expense
+T00207,2025-06-20,Udemy Course,Education,1180.0,UPI,Expense
+T00208,2025-06-22,Jio Recharge,Utilities,436.0,NetBanking,Expense
+T00209,2025-06-22,Uber,Transport,190.0,Card,Expense
+T00210,2025-06-23,Uber,Transport,445.0,Cash,Expense
+T00211,2025-06-24,Netflix,Entertainment,578.0,Cash,Expense
+T00212,2025-06-24,Zomato,Food & Dining,354.0,Cash,Expense
+T00213,2025-06-25,DMart,Groceries,1959.0,Card,Expense
+T00214,2025-06-27,House Rent,Rent,12000.0,Card,Expense
+T00215,2025-06-28,Swiggy,Food & Dining,635.0,NetBanking,Expense
+T00216,2025-06-30,Swiggy,Food & Dining,340.0,NetBanking,Expense
+T00217,2025-07-01,House Rent,Rent,12000.0,NetBanking,Expense
+T00218,2025-07-01,Uber,Transport,120.0,NetBanking,Expense
+T00219,2025-07-02,Swiggy,Food & Dining,385.0,NetBanking,Expense
+T00220,2025-07-02,Uber,Transport,276.0,Card,Expense
+T00221,2025-07-04,Swiggy,Food & Dining,191.0,Card,Expense
+T00222,2025-07-04,Zomato,Food & Dining,453.0,NetBanking,Expense
+T00223,2025-07-05,Apollo Pharmacy,Health,546.0,Card,Expense
+T00224,2025-07-05,Uber,Transport,119.0,UPI,Expense
+T00225,2025-07-05,Udemy Course,Education,1338.0,Card,Expense
+T00226,2025-07-06,Amazon,Shopping,405.0,Cash,Expense
+T00227,2025-07-06,Zomato,Food & Dining,460.0,Cash,Expense
+T00228,2025-07-07,Swiggy,Food & Dining,197.0,Cash,Expense
+T00229,2025-07-07,Swiggy,Food & Dining,313.0,Cash,Expense
+T00230,2025-07-10,BigBasket,Groceries,1122.0,Card,Expense
+T00231,2025-07-12,Amazon refund,Shopping,-813.0,NetBanking,Refund
+T00232,2025-07-14,BigBasket,Groceries,1627.0,NetBanking,Expense
+T00233,2025-07-14,Myntra,Shopping,510.0,Cash,Expense
+T00234,2025-07-18,BigBasket,Groceries,647.0,Card,Expense
+T00235,2025-07-18,UPI transfer to Ravi,Uncategorised,1046.0,UPI,Expense
+T00236,2025-07-19,Amazon,Shopping,517.0,Cash,Expense
+T00237,2025-07-19,Jio Recharge,Utilities,420.0,UPI,Expense
+T00238,2025-07-19,Zomato,Food & Dining,547.0,NetBanking,Expense
+T00239,2025-07-22,DMart,Groceries,1650.0,NetBanking,Expense
+T00240,2025-07-23,BookMyShow,Entertainment,607.0,UPI,Expense
+T00241,2025-07-23,Delhi Metro Recharge,Transport,208.0,Card,Expense
+T00242,2025-07-23,Netflix,Entertainment,236.0,NetBanking,Expense
+T00243,2025-07-23,Uber,Transport,130.0,UPI,Expense
+T00244,2025-07-24,BigBasket,Groceries,889.0,NetBanking,Expense
+T00245,2025-07-25,Uber,Transport,258.0,Cash,Expense
+T00246,2025-07-25,Zomato,Food & Dining,443.0,NetBanking,Expense
+T00247,2025-07-26,DMart,Groceries,1030.0,NetBanking,Expense
+T00248,2025-07-27,Swiggy,Food & Dining,490.0,UPI,Expense
+T00249,2025-07-28,Uber,Transport,163.0,UPI,Expense
+T00250,2025-07-30,Delhi Metro Recharge,Transport,334.0,UPI,Expense
+T00251,2025-07-30,Electricity Bill,Utilities,2517.0,Cash,Expense
+T00252,2025-07-31,Swiggy,Food & Dining,340.0,UPI,Expense
+T00253,2025-08-01,Uber,Transport,120.0,Cash,Expense
+T00254,2025-08-01,Zomato,Food & Dining,501.0,Card,Expense
+T00255,2025-08-02,BigBasket,Groceries,1246.0,UPI,Expense
+T00256,2025-08-03,BookMyShow,Entertainment,684.0,NetBanking,Expense
+T00257,2025-08-03,Uber,Transport,268.0,Card,Expense
+T00258,2025-08-04,Zomato,Food & Dining,570.0,Card,Expense
+T00259,2025-08-07,Zomato,Food & Dining,420.0,Cash,Expense
+T00260,2025-08-08,Jio Recharge,Utilities,588.0,Cash,Expense
+T00261,2025-08-10,Apollo Pharmacy,Health,1099.0,Card,Expense
+T00262,2025-08-11,Swiggy,Food & Dining,484.0,Card,Expense
+T00263,2025-08-12,DMart,Groceries,1200.0,UPI,Expense
+T00264,2025-08-12,Uber,Transport,289.0,Card,Expense
+T00265,2025-08-13,UPI transfer to Ravi,Uncategorised,520.0,NetBanking,Expense
+T00266,2025-08-14,BigBasket,Groceries,869.0,UPI,Expense
+T00267,2025-08-14,BigBasket,Groceries,1313.0,UPI,Expense
+T00268,2025-08-14,Uber,Transport,337.0,Cash,Expense
+T00269,2025-08-18,Amazon refund,Shopping,-896.0,NetBanking,Refund
+T00270,2025-08-18,DMart,Groceries,1732.0,Cash,Expense
+T00271,2025-08-19,Netflix,Entertainment,357.0,UPI,Expense
+T00272,2025-08-19,Udemy Course,Education,783.0,Cash,Expense
+T00273,2025-08-20,Uber,Transport,413.0,UPI,Expense
+T00274,2025-08-21,Swiggy,Food & Dining,513.0,UPI,Expense
+T00275,2025-08-22,Uber,Transport,436.0,Card,Expense
+T00276,2025-08-23,House Rent,Rent,12000.0,UPI,Expense
+T00277,2025-08-23,Swiggy,Food & Dining,363.0,NetBanking,Expense
+T00278,2025-08-24,Swiggy,Food & Dining,163.0,Cash,Expense
+T00279,2025-08-27,Amazon,Shopping,1802.0,UPI,Expense
+T00280,2025-08-28,BigBasket,Groceries,822.0,NetBanking,Expense
+T00281,2025-08-29,Amazon,Shopping,769.0,Cash,Expense
+T00282,2025-08-29,Electricity Bill,Utilities,1688.0,UPI,Expense
+T00283,2025-08-31,Delhi Metro Recharge,Transport,299.0,UPI,Expense
+T00284,2025-08-31,Delhi Metro Recharge,Transport,388.0,UPI,Expense
+T00285,2025-08-31,Myntra,Shopping,1092.0,UPI,Expense
+T00286,2025-08-31,Swiggy,Food & Dining,340.0,Cash,Expense
+T00287,2025-08-31,Swiggy,Food & Dining,631.0,UPI,Expense
+T00288,2025-08-31,Zomato,Food & Dining,675.0,Card,Expense
+T00289,2025-09-01,Uber,Transport,97.0,NetBanking,Expense
+T00290,2025-09-01,Uber,Transport,120.0,UPI,Expense
+T00291,2025-09-03,Swiggy,Food & Dining,540.0,Cash,Expense
+T00292,2025-09-03,Uber,Transport,218.0,Cash,Expense
+T00293,2025-09-03,Zomato,Food & Dining,204.0,NetBanking,Expense
+T00294,2025-09-04,Jio Recharge,Utilities,764.0,Cash,Expense
+T00295,2025-09-04,Myntra,Shopping,1995.0,UPI,Expense
+T00296,2025-09-06,Amazon,Shopping,797.0,UPI,Expense
+T00297,2025-09-06,Netflix,Entertainment,232.0,Cash,Expense
+T00298,2025-09-06,Swiggy,Food & Dining,271.0,Cash,Expense
+T00299,2025-09-07,Swiggy,Food & Dining,381.0,Card,Expense
+T00300,2025-09-08,DMart,Groceries,711.0,NetBanking,Expense
+T00301,2025-09-08,Uber,Transport,286.0,Cash,Expense
+T00302,2025-09-09,BigBasket,Groceries,1607.0,Card,Expense
+T00303,2025-09-10,Zomato,Food & Dining,273.0,UPI,Expense
+T00304,2025-09-11,Uber,Transport,376.0,UPI,Expense
+T00305,2025-09-11,Zomato,Food & Dining,626.0,UPI,Expense
+T00306,2025-09-13,Amazon,Shopping,3450.0,NetBanking,Expense
+T00307,2025-09-13,BigBasket,Groceries,1739.0,NetBanking,Expense
+T00308,2025-09-18,Swiggy,Food & Dining,163.0,Card,Expense
+T00309,2025-09-19,BigBasket,Groceries,1727.0,UPI,Expense
+T00310,2025-09-20,Electricity Bill,Utilities,2134.0,Card,Expense
+T00311,2025-09-20,Udemy Course,Education,807.0,UPI,Expense
+T00312,2025-09-22,Apollo Pharmacy,Health,648.0,Cash,Expense
+T00313,2025-09-23,DMart,Groceries,604.0,Card,Expense
+T00314,2025-09-23,Uber,Transport,287.0,UPI,Expense
+T00315,2025-09-24,BigBasket,Groceries,945.0,NetBanking,Expense
+T00316,2025-09-24,Delhi Metro Recharge,Transport,236.0,Cash,Expense
+T00317,2025-09-27,UPI transfer to Ravi,Uncategorised,199.0,NetBanking,Expense
+T00318,2025-09-29,Amazon refund,Shopping,-536.0,Cash,Refund
+T00319,2025-09-29,Delhi Metro Recharge,Transport,209.0,Card,Expense
+T00320,2025-09-29,Zomato,Food & Dining,689.0,NetBanking,Expense
+T00321,2025-09-30,BookMyShow,Entertainment,855.0,Card,Expense
+T00322,2025-09-30,House Rent,Rent,12000.0,NetBanking,Expense
+T00323,2025-09-30,Swiggy,Food & Dining,255.0,Card,Expense
+T00324,2025-09-30,Swiggy,Food & Dining,340.0,Card,Expense
+T00325,2025-10-01,Amazon,Shopping,3070.0,Cash,Expense
+T00326,2025-10-01,House Rent,Rent,12000.0,Cash,Expense
+T00327,2025-10-01,Uber,Transport,120.0,NetBanking,Expense
+T00328,2025-10-01,Zomato,Food & Dining,692.0,Card,Expense
+T00329,2025-10-02,Uber,Transport,106.0,Cash,Expense
+T00330,2025-10-03,Amazon,Shopping,1775.0,NetBanking,Expense
+T00331,2025-10-05,BigBasket,Groceries,803.0,Card,Expense
+T00332,2025-10-05,Uber,Transport,409.0,Cash,Expense
+T00333,2025-10-06,DMart,Groceries,909.0,NetBanking,Expense
+T00334,2025-10-07,Netflix,Entertainment,324.0,Cash,Expense
+T00335,2025-10-07,Udemy Course,Education,1058.0,UPI,Expense
+T00336,2025-10-07,Zomato,Food & Dining,522.0,UPI,Expense
+T00337,2025-10-09,BigBasket,Groceries,1591.0,UPI,Expense
+T00338,2025-10-10,Delhi Metro Recharge,Transport,237.0,UPI,Expense
+T00339,2025-10-14,Swiggy,Food & Dining,270.0,NetBanking,Expense
+T00340,2025-10-14,Swiggy,Food & Dining,444.0,Card,Expense
+T00341,2025-10-17,Amazon refund,Shopping,-659.0,Card,Refund
+T00342,2025-10-17,BigBasket,Groceries,511.0,NetBanking,Expense
+T00343,2025-10-17,DMart,Groceries,1473.0,NetBanking,Expense
+T00344,2025-10-18,Zomato,Food & Dining,231.0,UPI,Expense
+T00345,2025-10-19,Swiggy,Food & Dining,253.0,Cash,Expense
+T00346,2025-10-19,Uber,Transport,321.0,NetBanking,Expense
+T00347,2025-10-21,Electricity Bill,Utilities,1723.0,NetBanking,Expense
+T00348,2025-10-21,UPI transfer to Ravi,Uncategorised,354.0,NetBanking,Expense
+T00349,2025-10-23,BookMyShow,Entertainment,638.0,UPI,Expense
+T00350,2025-10-23,Uber,Transport,435.0,Cash,Expense
+T00351,2025-10-25,Myntra,Shopping,686.0,NetBanking,Expense
+T00352,2025-10-26,BigBasket,Groceries,961.0,UPI,Expense
+T00353,2025-10-27,Delhi Metro Recharge,Transport,252.0,Card,Expense
+T00354,2025-10-27,Swiggy,Food & Dining,483.0,NetBanking,Expense
+T00355,2025-10-27,Swiggy,Food & Dining,557.0,Cash,Expense
+T00356,2025-10-27,Uber,Transport,216.0,Cash,Expense
+T00357,2025-10-28,Jio Recharge,Utilities,457.0,NetBanking,Expense
+T00358,2025-10-29,Apollo Pharmacy,Health,920.0,Cash,Expense
+T00359,2025-10-29,Zomato,Food & Dining,285.0,UPI,Expense
+T00360,2025-10-31,Swiggy,Food & Dining,340.0,UPI,Expense
+T00361,2025-11-01,Swiggy,Food & Dining,478.0,NetBanking,Expense
+T00362,2025-11-01,Uber,Transport,120.0,UPI,Expense
+T00363,2025-11-02,Delhi Metro Recharge,Transport,363.0,NetBanking,Expense
+T00364,2025-11-02,Netflix,Entertainment,408.0,UPI,Expense
+T00365,2025-11-03,Amazon,Shopping,682.0,Card,Expense
+T00366,2025-11-03,Swiggy,Food & Dining,207.0,NetBanking,Expense
+T00367,2025-11-04,Uber,Transport,377.0,Card,Expense
+T00368,2025-11-06,Zomato,Food & Dining,562.0,Cash,Expense
+T00369,2025-11-08,Zomato,Food & Dining,610.0,UPI,Expense
+T00370,2025-11-09,Swiggy,Food & Dining,480.0,Card,Expense
+T00371,2025-11-09,Zomato,Food & Dining,392.0,NetBanking,Expense
+T00372,2025-11-09,Zomato,Food & Dining,653.0,NetBanking,Expense
+T00373,2025-11-11,Amazon,Shopping,2981.0,UPI,Expense
+T00374,2025-11-11,UPI transfer to Ravi,Uncategorised,1264.0,Card,Expense
+T00375,2025-11-12,Swiggy,Food & Dining,586.0,NetBanking,Expense
+T00376,2025-11-13,BigBasket,Groceries,1383.0,NetBanking,Expense
+T00377,2025-11-14,Uber,Transport,446.0,UPI,Expense
+T00378,2025-11-15,Amazon refund,Shopping,-231.0,UPI,Refund
+T00379,2025-11-15,BigBasket,Groceries,1605.0,Card,Expense
+T00380,2025-11-16,Electricity Bill,Utilities,2025.0,UPI,Expense
+T00381,2025-11-17,Uber,Transport,190.0,UPI,Expense
+T00382,2025-11-17,Uber,Transport,429.0,NetBanking,Expense
+T00383,2025-11-18,Swiggy,Food & Dining,379.0,UPI,Expense
+T00384,2025-11-20,Delhi Metro Recharge,Transport,225.0,Cash,Expense
+T00385,2025-11-20,Udemy Course,Education,633.0,Card,Expense
+T00386,2025-11-21,DMart,Groceries,1017.0,Card,Expense
+T00387,2025-11-21,Uber,Transport,219.0,UPI,Expense
+T00388,2025-11-22,House Rent,Rent,12000.0,UPI,Expense
+T00389,2025-11-22,Jio Recharge,Utilities,471.0,NetBanking,Expense
+T00390,2025-11-27,BigBasket,Groceries,1445.0,Card,Expense
+T00391,2025-11-27,BookMyShow,Entertainment,398.0,Cash,Expense
+T00392,2025-11-28,Apollo Pharmacy,Health,771.0,UPI,Expense
+T00393,2025-11-28,BigBasket,Groceries,711.0,UPI,Expense
+T00394,2025-11-29,DMart,Groceries,1770.0,Card,Expense
+T00395,2025-11-30,Myntra,Shopping,1369.0,Cash,Expense
+T00396,2025-11-30,Swiggy,Food & Dining,340.0,UPI,Expense
+T00397,2025-12-01,Uber,Transport,120.0,Card,Expense
+T00398,2025-12-03,Zomato,Food & Dining,548.0,Card,Expense
+T00399,2025-12-04,Electricity Bill,Utilities,1409.0,NetBanking,Expense
+T00400,2025-12-04,Uber,Transport,129.0,UPI,Expense
+T00401,2025-12-04,Uber,Transport,211.0,Cash,Expense
+T00402,2025-12-05,Swiggy,Food & Dining,582.0,Cash,Expense
+T00403,2025-12-06,Delhi Metro Recharge,Transport,494.0,UPI,Expense
+T00404,2025-12-09,Amazon refund,Shopping,-482.0,Card,Refund
+T00405,2025-12-09,BigBasket,Groceries,986.0,Card,Expense
+T00406,2025-12-09,Netflix,Entertainment,598.0,NetBanking,Expense
+T00407,2025-12-11,BookMyShow,Entertainment,707.0,Cash,Expense
+T00408,2025-12-12,BigBasket,Groceries,1789.0,UPI,Expense
+T00409,2025-12-13,Swiggy,Food & Dining,173.0,NetBanking,Expense
+T00410,2025-12-14,Uber,Transport,362.0,NetBanking,Expense
+T00411,2025-12-15,DMart,Groceries,1611.0,Card,Expense
+T00412,2025-12-16,Amazon,Shopping,526.0,UPI,Expense
+T00413,2025-12-16,Apollo Pharmacy,Health,973.0,NetBanking,Expense
+T00414,2025-12-16,Swiggy,Food & Dining,331.0,Cash,Expense
+T00415,2025-12-16,Zomato,Food & Dining,658.0,UPI,Expense
+T00416,2025-12-17,Udemy Course,Education,778.0,NetBanking,Expense
+T00417,2025-12-18,Amazon,Shopping,661.0,Card,Expense
+T00418,2025-12-18,DMart,Groceries,1650.0,Cash,Expense
+T00419,2025-12-20,House Rent,Rent,12000.0,UPI,Expense
+T00420,2025-12-20,Myntra,Shopping,2091.0,NetBanking,Expense
+T00421,2025-12-21,Zomato,Food & Dining,385.0,Card,Expense
+T00422,2025-12-23,Uber,Transport,220.0,Cash,Expense
+T00423,2025-12-24,BigBasket,Groceries,744.0,UPI,Expense
+T00424,2025-12-25,Jio Recharge,Utilities,363.0,Card,Expense
+T00425,2025-12-25,Uber,Transport,287.0,NetBanking,Expense
+T00426,2025-12-27,Zomato,Food & Dining,509.0,UPI,Expense
+T00427,2025-12-28,Swiggy,Food & Dining,210.0,Card,Expense
+T00428,2025-12-29,Delhi Metro Recharge,Transport,427.0,Card,Expense
+T00429,2025-12-29,Swiggy,Food & Dining,520.0,Card,Expense
+T00430,2025-12-30,BigBasket,Groceries,865.0,Cash,Expense
+T00431,2025-12-31,Swiggy,Food & Dining,340.0,Cash,Expense
+T00432,2025-12-31,UPI transfer to Ravi,Uncategorised,924.0,Cash,Expense
